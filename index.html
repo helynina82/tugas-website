@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Helya Ainina</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f7f2;
+    color: #25332f;
+}
+
+header {
+    background: #ffffff;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px #00000008;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #31594d;
+}
+
+nav a {
+    text-decoration: none;
+    color: #52665d;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #91ad98;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #f8f7f2, #e1ebe1);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero small {
+    color: #71917c;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 20px 0;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #71917c;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #718078;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background: #31594d;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #789582;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.judul {
+    font-size: 36px;
+    color: #31594d;
+    margin-bottom: 25px;
+}
+
+.about {
+    line-height: 2;
+    color: #718078;
+    font-size: 16px;
+    max-width: 800px;
+}
+
+.quote {
+    margin-top: 25px;
+    padding: 25px;
+    background: #e1ebe1;
+    border-left: 5px solid #71917c;
+    color: #31594d;
+    font-style: italic;
+}
+
+.education {
+    background: #edf1e9;
+}
+
+.edu-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 750px;
+    border: 1px solid #e5e9e2;
+}
+
+.edu-card h3 {
+    color: #31594d;
+    margin-bottom: 15px;
+}
+
+.edu-card p {
+    color: #718078;
+    line-height: 1.8;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 600px;
+}
+
+.contact-item {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e5e9e2;
+}
+
+.contact-item h3 {
+    color: #31594d;
+    margin-bottom: 8px;
+}
+
+.contact-item a {
+    color: #718078;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #31594d;
+}
+
+footer {
+    background: #31594d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .judul {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HELYA.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Tentang</a>
+        <a href="#education">Pendidikan</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <small>WELCOME TO MY PORTFOLIO</small>
+
+        <h1>
+            Halo, Saya<br>
+            <span>Helya Ainina.</span>
+        </h1>
+
+        <p>
+            Saya adalah mahasiswa Ilmu Komputer
+            yang memiliki semangat untuk terus belajar,
+            berkembang, dan mengenal dunia teknologi.
+            Selamat datang di website portofolio pribadi saya.
+        </p>
+
+        <a href="#about" class="btn">
+            Kenali Saya →
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="judul">Tentang Saya</h2>
+
+    <p class="about">
+        Perkenalkan, nama saya Helya Ainina.
+        Saya merupakan mahasiswa Program Studi
+        Ilmu Komputer di Institut Ilmu Kesehatan
+        dan Teknologi Nurdin Abdurrahman.
+
+        <br><br>
+
+        Saya memiliki ketertarikan terhadap dunia
+        teknologi dan perkembangan digital.
+        Saya senang mempelajari hal-hal baru,
+        menambah wawasan, serta mengembangkan
+        kemampuan melalui proses pembelajaran.
+
+        <br><br>
+
+        Bagi saya, pendidikan merupakan salah satu
+        langkah penting untuk meraih masa depan
+        yang lebih baik.
+    </p>
+
+    <div class="quote">
+        "Jangan berhenti belajar, karena setiap
+        langkah kecil membawa kita menuju masa depan."
+    </div>
+</section>
+
+<!-- PENDIDIKAN -->
+<section class="education" id="education">
+    <h2 class="judul">Pendidikan</h2>
+
+    <div class="edu-card">
+        <h3>
+            Institut Ilmu Kesehatan dan Teknologi
+            Nurdin Abdurrahman
+        </h3>
+
+        <p>
+            Program Studi: Ilmu Komputer
+        </p>
+
+        <p>
+            Fokus pada pembelajaran, pengembangan
+            pengetahuan, serta eksplorasi teknologi.
+        </p>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="contact">
+    <h2 class="judul">Hubungi Saya</h2>
+
+    <p class="about">
+        Terima kasih telah mengunjungi website
+        portofolio saya. Mari terhubung melalui
+        informasi kontak berikut.
+    </p>
+
+    <div class="contact-box">
+
+        <div class="contact-item">
+            <h3>Email</h3>
+            <a href="mailto:helynina82@gmail">
+                helynina82@gmail
+            </a>
+        </div>
+
+        <div class="contact-item">
+            <h3>Instagram</h3>
+            <a href="https://instagram.com/hlyaaininaa_/"
+               target="_blank">
+                @hlyaaininaa_
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 Helya Ainina |
+        Personal Portfolio
+    </p>
+    <p>Terima kasih telah berkunjung ♡</p>
+</footer>
+
+</body>
+</html>
